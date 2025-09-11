@@ -7,4 +7,11 @@ Here’s ~~strikethrough text~~.
 
 ## Code Block Example
 ```bash
-git status
+
+
+ # My Favorite Programming Languages
+- C
+- Python
+- Java
+- JavaScript
+
